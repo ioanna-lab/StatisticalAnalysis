@@ -1,0 +1,7 @@
+Channel_A,Channel_B,Rate_A,Rate_B,Difference,Pct_Diff,Odds_Ratio,p_value,Sig_raw,Sig_Bonferroni,p_value_fdr,Sig_FDR
+Email,Influencer Marketing,0.5089,0.5073,-0.0015,-0.3,1.006,0.0,True,True,0.0,True
+Email,Paid Ads,0.5089,0.4837,-0.0252,-4.9,1.106,0.0,True,True,0.0,True
+Email,Social Media,0.5089,0.51,0.0011,0.2,0.996,1e-06,True,True,1e-06,True
+Influencer Marketing,Paid Ads,0.5073,0.4837,-0.0236,-4.7,1.099,0.0,True,True,0.0,True
+Influencer Marketing,Social Media,0.5073,0.51,0.0026,0.5,0.99,0.0,True,True,0.0,True
+Paid Ads,Social Media,0.4837,0.51,0.0263,5.4,0.9,0.0,True,True,0.0,True

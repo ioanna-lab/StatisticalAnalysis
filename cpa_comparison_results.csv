@@ -1,0 +1,7 @@
+Channel_A,Channel_B,Mean_CPA_A,Mean_CPA_B,Difference,Pct_Diff,t_stat,p_value,Cohens_d,Effect_Size,Sig_raw,n_A,n_B,Sig_Bonferroni,p_value_fdr,Sig_FDR
+Email,Influencer Marketing,2.92,2.84,-0.07,-2.5,0.143,0.88637,-0.009,negligible,False,499,519,False,0.88637,False
+Email,Paid Ads,2.92,3.64,0.72,24.7,-1.251,0.211378,0.08,negligible,False,499,484,False,0.634134,False
+Email,Social Media,2.92,3.23,0.31,10.7,-0.537,0.591061,0.034,negligible,False,499,478,False,0.7092731999999999,False
+Influencer Marketing,Paid Ads,2.84,3.64,0.79,27.9,-1.498,0.134605,0.095,negligible,False,519,484,False,0.634134,False
+Influencer Marketing,Social Media,2.84,3.23,0.38,13.5,-0.721,0.471207,0.046,negligible,False,519,478,False,0.7092731999999999,False
+Paid Ads,Social Media,3.64,3.23,-0.41,-11.3,0.686,0.49287,-0.044,negligible,False,484,478,False,0.7092731999999999,False
